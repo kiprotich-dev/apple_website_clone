@@ -1,0 +1,110 @@
+<div class="form-grid">
+  <article class="form-card" data-form-panel="contact">
+    <h3>Contact us</h3>
+    <p>Send our team a message.</p>
+    <form data-api="/api/forms/contact">
+      <label>Name<input name="name" autocomplete="name" maxlength="100" required /></label>
+      <label>Email<input name="email" type="email" autocomplete="email" maxlength="254" required /></label>
+      <label>Message<textarea name="message" rows="4" maxlength="3000" required></textarea></label>
+      <button class="button primary" type="submit">Send message</button>
+      <p class="form-status" role="status" aria-live="polite"></p>
+    </form>
+  </article>
+
+  <article class="form-card" data-form-panel="trade-in">
+    <h3>Trade-in request</h3>
+    <p>Tell us about your device and we’ll follow up.</p>
+    <form data-api="/api/forms/trade-in">
+      <label>Name<input name="name" autocomplete="name" maxlength="100" required /></label>
+      <label>Email<input name="email" type="email" autocomplete="email" maxlength="254" required /></label>
+      <label>Device model<input name="device" maxlength="120" placeholder="For example, iPhone 13" required /></label>
+      <label>Condition
+        <select name="condition" required>
+          <option value="">Choose condition</option>
+          <option value="excellent">Excellent</option>
+          <option value="good">Good</option>
+          <option value="fair">Fair</option>
+        </select>
+      </label>
+      <label>Additional details <span>(optional)</span><textarea name="details" rows="3" maxlength="1000"></textarea></label>
+      <button class="button primary" type="submit">Request an estimate</button>
+      <p class="form-status" role="status" aria-live="polite"></p>
+    </form>
+  </article>
+
+  <article class="form-card" data-form-panel="product-inquiry">
+    <h3>Product inquiry</h3>
+    <p>Ask a question or request a follow-up. This isn’t an order or payment.</p>
+    <form data-api="/api/forms/product-inquiry">
+      <label>Name<input name="name" autocomplete="name" maxlength="100" required /></label>
+      <label>Email<input name="email" type="email" autocomplete="email" maxlength="254" required /></label>
+      <label>Product
+        <select name="product" required>
+          <option value="">Choose a product</option>
+          <option>iPhone 16 Pro</option>
+          <option>MacBook Air</option>
+          <option>iPad Air</option>
+          <option>Apple Watch Series 10</option>
+          <option>AirPods 4</option>
+          <option>Apple Card</option>
+        </select>
+      </label>
+      <label>Question <span>(optional)</span><textarea name="message" rows="3" maxlength="2000"></textarea></label>
+      <button class="button primary" type="submit">Send inquiry</button>
+      <p class="form-status" role="status" aria-live="polite"></p>
+    </form>
+  </article>
+
+  <article class="form-card" data-form-panel="newsletter">
+    <h3>Stay in the know</h3>
+    <p>Sign up for occasional product and store updates. Confirm your email to subscribe.</p>
+    <form data-api="/api/forms/newsletter">
+      <label>Email<input name="email" type="email" autocomplete="email" maxlength="254" required /></label>
+      <label class="checkbox-label"><input name="consent" type="checkbox" required /> I agree to receive email updates.</label>
+      <button class="button primary" type="submit">Sign up</button>
+      <p class="form-status" role="status" aria-live="polite"></p>
+    </form>
+  </article>
+
+  <article class="form-card account-card" data-form-panel="account">
+    <div class="account-intro">
+      <p class="eyebrow">Your account</p>
+      <h2>One account. All your things.</h2>
+      <p>Create an account or sign in. Email verification and password reset links are sent to your inbox.</p>
+    </div>
+    <div id="account-welcome" class="account-welcome" hidden>
+      <p class="form-status" role="status" aria-live="polite"></p>
+      <button class="button secondary" type="button" data-action="logout">Sign out</button>
+    </div>
+    <div id="account-forms">
+      <div class="account-tabs">
+        <button class="account-tab active" type="button" data-account-view="login">Sign in</button>
+        <button class="account-tab" type="button" data-account-view="register">Create account</button>
+      </div>
+      <p class="form-status account-status" id="account-status" role="status" aria-live="polite"></p>
+      <form id="login-form" data-api="/api/auth/login">
+        <label>Email<input name="email" type="email" autocomplete="email" maxlength="254" required /></label>
+        <label>Password<input name="password" type="password" autocomplete="current-password" maxlength="128" required /></label>
+        <button class="button primary" type="submit">Sign in</button>
+        <button class="text-button" type="button" data-account-view="reset-request">Forgot password?</button>
+      </form>
+      <form id="register-form" data-api="/api/auth/register" hidden>
+        <label>Name<input name="name" autocomplete="name" maxlength="80" required /></label>
+        <label>Email<input name="email" type="email" autocomplete="email" maxlength="254" required /></label>
+        <label>Password<input name="password" type="password" autocomplete="new-password" minlength="12" maxlength="128" required /></label>
+        <p class="field-note">Use at least 12 characters.</p>
+        <button class="button primary" type="submit">Create account</button>
+      </form>
+      <form id="reset-request-form" data-api="/api/auth/password-reset/request" hidden>
+        <label>Email<input name="email" type="email" autocomplete="email" maxlength="254" required /></label>
+        <button class="button primary" type="submit">Send reset link</button>
+        <button class="text-button" type="button" data-account-view="login">Back to sign in</button>
+      </form>
+      <form id="reset-confirm-form" data-api="/api/auth/password-reset/confirm" hidden>
+        <label>New password<input name="password" type="password" autocomplete="new-password" minlength="12" maxlength="128" required /></label>
+        <button class="button primary" type="submit">Reset password</button>
+      </form>
+    </div>
+    <p class="privacy-note">We only use the details you submit to respond to your request. Never send payment-card details through these forms.</p>
+  </article>
+</div>

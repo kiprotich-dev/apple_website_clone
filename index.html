@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Apple</title>
+    <meta name="description" content="Discover the latest Apple products." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="nav-wrap">
+      <nav class="nav" aria-label="Main navigation">
+        <a class="brand" href="#" aria-label="Apple home">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.05 20.28c-.98.95-2.05.8-3.08.35-1.09-.46-2.09-.48-3.24 0-1.44.62-2.2.44-3.06-.35C2.79 15.25 3.51 7.59 9.05 7.31c1.36.07 2.31.72 3.1.77 1.25-.23 2.45-.92 3.79-.84 1.6.12 2.8.78 3.59 1.89-3.17 1.91-2.42 6.04.49 7.25-.63 1.48-1.43 2.95-2.97 3.9ZM12.03 7.25C11.88 5.02 13.67 3.18 15.76 3c.29 2.58-2.34 4.5-3.73 4.25Z"/></svg>
+        </a>
+        <button class="menu-button" type="button" aria-label="Open menu" aria-expanded="false">
+          <span></span><span></span>
+        </button>
+        <div class="nav-links">
+          <a href="#store">Store</a>
+          <a href="#mac">Mac</a>
+          <a href="#ipad">iPad</a>
+          <a href="#iphone">iPhone</a>
+          <a href="#watch">Watch</a>
+          <a href="#airpods">AirPods</a>
+          <a href="#entertainment">TV &amp; Home</a>
+          <a href="/forms.html?type=account" data-form="account">Account</a>
+          <a href="#support">Support</a>
+        </div>
+        <button class="icon-button search-button" type="button" aria-label="Search">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 5 5"/></svg>
+        </button>
+        <button class="icon-button bag-button" type="button" aria-label="Shopping bag">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l-1 12H6L5 8Z"/><path d="M9 9V6a3 3 0 0 1 6 0v3"/></svg>
+        </button>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero hero-iphone" id="iphone">
+        <div class="hero-copy">
+          <p class="eyebrow">New</p>
+          <h1>iPhone 16 Pro</h1>
+          <p class="tagline">Built for Apple Intelligence.</p>
+          <div class="actions">
+            <a class="button primary" href="/forms.html?type=product-inquiry&amp;product=iPhone%2016%20Pro" data-form="product-inquiry" data-product="iPhone 16 Pro">Learn more</a>
+            <a class="button secondary" href="/forms.html?type=product-inquiry&amp;product=iPhone%2016%20Pro" data-form="product-inquiry" data-product="iPhone 16 Pro">Buy</a>
+          </div>
+        </div>
+        <div class="hero-image-stage">
+          <img class="hero-image" src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&amp;fit=crop&amp;w=1800&amp;q=85" alt="Smartphone photographed against a dark background" fetchpriority="high" />
+        </div>
+      </section>
+
+      <section class="hero hero-mac" id="mac">
+        <div class="hero-copy dark-copy">
+          <p class="eyebrow">New</p>
+          <h2>MacBook Air</h2>
+          <p class="tagline">Supercharged by M4.</p>
+          <div class="actions">
+            <a class="button primary" href="/forms.html?type=product-inquiry&amp;product=MacBook%20Air" data-form="product-inquiry" data-product="MacBook Air">Learn more</a>
+            <a class="button secondary" href="/forms.html?type=product-inquiry&amp;product=MacBook%20Air" data-form="product-inquiry" data-product="MacBook Air">Buy</a>
+          </div>
+        </div>
+        <div class="hero-image-stage">
+          <img class="hero-image" src="https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&amp;fit=crop&amp;w=1800&amp;q=85" alt="Laptop on a desk" loading="lazy" />
+        </div>
+      </section>
+
+      <section class="hero hero-ipad" id="ipad">
+        <div class="hero-copy">
+          <h2>iPad Air</h2>
+          <p class="tagline">Two sizes. Fast, fluid, and powerful.</p>
+          <div class="actions">
+            <a class="button primary" href="/forms.html?type=product-inquiry&amp;product=iPad%20Air" data-form="product-inquiry" data-product="iPad Air">Learn more</a>
+            <a class="button secondary" href="/forms.html?type=product-inquiry&amp;product=iPad%20Air" data-form="product-inquiry" data-product="iPad Air">Buy</a>
+          </div>
+        </div>
+        <div class="hero-image-stage">
+          <img class="hero-image" src="https://images.unsplash.com/photo-1544244015-0df4b3ffc6b0?auto=format&amp;fit=crop&amp;w=1600&amp;q=85" alt="Tablet with a colorful screen" loading="lazy" />
+        </div>
+      </section>
+
+      <section class="tile-grid" id="watch">
+        <article class="tile watch-tile">
+          <div class="tile-copy">
+            <p class="product-name">WATCH <span>Series 10</span></p>
+            <p class="tile-tagline">Thinstant classic.</p>
+            <div class="actions">
+              <a class="button primary small" href="/forms.html?type=product-inquiry&amp;product=Apple%20Watch%20Series%2010" data-form="product-inquiry" data-product="Apple Watch Series 10">Learn more</a>
+              <a class="button secondary small" href="/forms.html?type=product-inquiry&amp;product=Apple%20Watch%20Series%2010" data-form="product-inquiry" data-product="Apple Watch Series 10">Buy</a>
+            </div>
+          </div>
+          <img class="tile-image" src="https://images.unsplash.com/photo-1546868871-7041f2a55e12?auto=format&amp;fit=crop&amp;w=1200&amp;q=85" alt="Smartwatch close-up" loading="lazy" />
+        </article>
+
+        <article class="tile airpod-tile" id="airpods">
+          <div class="tile-copy">
+            <h3>AirPods 4</h3>
+            <p class="tile-tagline">Iconic. Now supersonic.</p>
+            <div class="actions">
+              <a class="button primary small" href="/forms.html?type=product-inquiry&amp;product=AirPods%204" data-form="product-inquiry" data-product="AirPods 4">Learn more</a>
+              <a class="button secondary small" href="/forms.html?type=product-inquiry&amp;product=AirPods%204" data-form="product-inquiry" data-product="AirPods 4">Buy</a>
+            </div>
+          </div>
+          <img class="tile-image" src="https://images.unsplash.com/photo-1606220945770-b5b6c2c55bf1?auto=format&amp;fit=crop&amp;w=1200&amp;q=85" alt="Wireless earbuds" loading="lazy" />
+        </article>
+
+        <article class="tile trade-tile" id="store">
+          <div class="tile-copy">
+            <h3>Trade In</h3>
+            <p class="tile-tagline">Get $180–$650 for your eligible device.</p>
+            <a class="button secondary small" href="/forms.html?type=trade-in" data-form="trade-in">Estimate your value</a>
+          </div>
+          <img class="tile-image" src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&amp;fit=crop&amp;w=1200&amp;q=85" alt="Smartphone available for trade-in" loading="lazy" />
+        </article>
+
+        <article class="tile card-tile">
+          <div class="tile-copy">
+            <h3>Apple Card</h3>
+            <p class="tile-tagline">Get up to 3% Daily Cash back.</p>
+            <div class="actions">
+              <a class="button primary small" href="/forms.html?type=product-inquiry&amp;product=Apple%20Card" data-form="product-inquiry" data-product="Apple Card">Learn more</a>
+              <a class="button secondary small" href="/forms.html?type=product-inquiry&amp;product=Apple%20Card" data-form="product-inquiry" data-product="Apple Card">Apply now</a>
+            </div>
+          </div>
+          <img class="tile-image" src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&amp;fit=crop&amp;w=1200&amp;q=85" alt="Paying with a card at checkout" loading="lazy" />
+        </article>
+      </section>
+
+      <section class="promo-strip" id="entertainment" aria-label="Entertainment">
+        <div class="slide active">
+          <div class="slide-art">
+            <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&amp;fit=crop&amp;w=1800&amp;q=85" alt="" loading="lazy" />
+            <span>Severance</span>
+          </div>
+          <div class="slide-caption"><strong>Drama</strong><span>Work is mysterious and important.</span></div>
+        </div>
+        <div class="slide">
+          <div class="slide-art slide-art-two">
+            <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&amp;fit=crop&amp;w=1800&amp;q=85" alt="" loading="lazy" />
+            <span>The Gorge</span>
+          </div>
+          <div class="slide-caption"><strong>Thriller</strong><span>Some secrets are better kept apart.</span></div>
+        </div>
+      </section>
+
+    </main>
+
+    <footer id="support">
+      <div class="footer-inner">
+        <div class="footer-column">
+          <strong>Shop and Learn</strong>
+          <a href="#">Store</a><a href="#">Mac</a><a href="#">iPad</a><a href="#">iPhone</a><a href="#">Watch</a>
+        </div>
+        <div class="footer-column">
+          <strong>Services</strong>
+          <a href="#">Apple Music</a><a href="#">Apple TV+</a><a href="#">Apple Arcade</a><a href="#">iCloud+</a>
+        </div>
+        <div class="footer-column">
+          <strong>Apple Store</strong>
+          <a href="#">Find a Store</a><a href="#">Genius Bar</a><a href="#">Today at Apple</a><a href="#">Shopping Help</a>
+        </div>
+        <div class="footer-column">
+          <strong>For Business</strong>
+          <a href="#">Apple and Business</a><a href="#">Shop for Business</a><a href="#">Apple and Education</a>
+        </div>
+        <div class="footer-column">
+          <strong>Get in touch</strong>
+          <a href="/forms.html?type=contact" data-form="contact">Contact us</a>
+          <a href="/forms.html?type=trade-in" data-form="trade-in">Trade-in estimate</a>
+          <a href="/forms.html?type=newsletter" data-form="newsletter">Email updates</a>
+        </div>
+      </div>
+      <p class="copyright">Copyright © 2026 Apple Inc. All rights reserved.</p>
+    </footer>
+
+    <div class="search-overlay" aria-hidden="true">
+      <div class="search-box">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 5 5"/></svg>
+        <input type="search" placeholder="Search apple.com" aria-label="Search apple.com" />
+        <button type="button" class="search-close" aria-label="Close search">×</button>
+      </div>
+    </div>
+
+    <dialog class="forms-dialog" aria-label="Form dialog">
+      <div class="dialog-header">
+        <span class="dialog-title">Contact</span>
+        <button class="dialog-close" type="button" aria-label="Close form">×</button>
+      </div>
+      <div class="dialog-form-content"></div>
+    </dialog>
+
+    <script src="script.js"></script>
+    <script src="forms.js"></script>
+  </body>
+</html>
